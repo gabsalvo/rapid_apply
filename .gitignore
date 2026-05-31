@@ -1,0 +1,20 @@
+# Generated applications
+output/
+
+# Your content + saved GUI bullet presets (personal; keep local)
+content.json
+user_presets.json
+
+# LaTeX build artifacts (in case any escape the output folder)
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+Thumbs.db

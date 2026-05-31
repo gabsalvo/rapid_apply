@@ -1,0 +1,13 @@
+Subject: <<ROLE>> at <<COMPANY>> — <<SUBJECT_TAG>>
+
+Hi <<MANAGER>>,
+
+I'm <<NAME>>, <<WHO_I_AM>>.
+I've been following <<DETAIL>> at <<COMPANY>>, and it lines up closely with the work I do.
+For a <<ROLE>>, I could <<VALUE>>.
+<<ASK>>
+
+Best,
+<<NAME>>
+<<CONTACT_PLAIN>>
+CV attached.
